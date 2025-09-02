@@ -82,7 +82,6 @@ class VectorCollection:
             query_texts=[input_text], n_results=n_results, include=["documents", "metadatas", "embeddings", "distances"]
         )
         items = []
-        print(response)
         for id, document, metadata, distance, embedding in zip(
             response["ids"][0],
             response["documents"][0],
