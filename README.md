@@ -11,4 +11,4 @@ code used in the worksheets
 there are 3 ways to run the worksheets:
 * in github codespaces: the codespace will be initialized with the dev container specified in this repo - no additional setup is required
 * dev container locally: run the dev container from your local machine - no additional setup is required
-* local - no dev container (not recommended): install via poetry
+* local - no dev container (not recommended): install via poetry (python version >=3.10)
